@@ -1,0 +1,33 @@
+{
+    "name": "furman/module-search-suggest",
+    "description": "Product suggestions while typing in the search box: image, name and price. Works per store view.",
+    "type": "magento2-module",
+    "version": "1.1.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Artur Furmańczyk"
+        }
+    ],
+    "require": {
+        "php": "~8.2.0||~8.3.0||~8.4.0",
+        "ext-mbstring": "*",
+        "magento/framework": "*",
+        "magento/module-catalog": "*",
+        "magento/module-catalog-search": "*",
+        "magento/module-checkout": "*",
+        "magento/module-config": "*",
+        "magento/module-customer": "*",
+        "magento/module-elasticsearch": "*",
+        "magento/module-search": "*",
+        "magento/module-store": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Furman\\SearchSuggest\\": ""
+        }
+    }
+}

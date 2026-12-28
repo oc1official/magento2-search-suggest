@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <furman_search_suggest>
+            <general>
+                <enabled>0</enabled>
+                <audience>logged_in</audience>
+                <limit>6</limit>
+                <min_length>2</min_length>
+                <delay>180</delay>
+                <out_of_stock>demote</out_of_stock>
+            </general>
+            <display>
+                <show_image>1</show_image>
+                <image_id>cart_page_product_thumbnail</image_id>
+                <show_price>1</show_price>
+                <input_selector>form.minisearch input[name="q"], #search</input_selector>
+            </display>
+            <style>
+                <accent_color></accent_color>
+                <button_background></button_background>
+                <button_text></button_text>
+            </style>
+            <cache>
+                <ttl>600</ttl>
+                <max_length>20</max_length>
+            </cache>
+        </furman_search_suggest>
+    </default>
+</config>
