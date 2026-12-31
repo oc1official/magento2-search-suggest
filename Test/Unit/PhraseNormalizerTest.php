@@ -21,7 +21,7 @@ class PhraseNormalizerTest extends TestCase
 
     public function testCollapsesWhitespaceTrimsAndLowercasesMultibyte(): void
     {
-        $this->assertSame('ślad na wodzie', (new PhraseNormalizer())->normalize("  Ślad   NA  Wodzie  "));
+        $this->assertSame('ślad on water', (new PhraseNormalizer())->normalize("  Ślad   ON  Water  "));
     }
 
     /** NBSP belongs to \p{Z}. */

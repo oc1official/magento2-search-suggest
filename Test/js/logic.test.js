@@ -121,7 +121,7 @@ test('panelPosition needs at least 44 px below the field', () => {
 });
 
 test('normalize trims, lowers and cuts by characters, not bytes', () => {
-    assert.strictEqual(normalize('  ŻÓŁTY \u0000  Smar '), 'żółty smar');
+    assert.strictEqual(normalize('  ŻÓŁTY \u0000  Lamp '), 'żółty lamp');
     assert.strictEqual(normalize('ż'.repeat(70)), 'ż'.repeat(64));
     assert.strictEqual(normalize(null), '');
 });
